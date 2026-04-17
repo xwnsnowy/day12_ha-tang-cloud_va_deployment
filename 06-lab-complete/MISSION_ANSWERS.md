@@ -55,6 +55,7 @@ Date: 2026-04-17
 - Platform: Railway
 - URL: https://day12-agent-deployment-production-9f8d.up.railway.app
 - Env vars configured: `AGENT_API_KEY`, `JWT_SECRET`, `ENVIRONMENT`, `PORT`, `RATE_LIMIT_PER_MINUTE`, `DAILY_BUDGET_USD`
+- Screenshot: [Deployment dashboard](screenshots/deploy-dashboard.png)
 
 ### Exercise 3.2: render.yaml vs railway.toml
 
